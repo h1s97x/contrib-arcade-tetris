@@ -19,9 +19,11 @@ Falling pieces line up with the contribution grid.
 from a fixed 53×7 sample grid by `contrib-core`; no API token is needed to view
 them. Regenerate with `bun run demo:shells` in the core repo.
 
-CNB: `h1s97x/plugins/contrib-arcade-tetris`. GitHub mirror: `h1s97x/contrib-arcade-tetris`. Create this mirror separately to use the shell as a GitHub Action.
-`action.yml` points at the core mirror `h1s97x/contrib-core`, which must exist before
-this shell's workflow can run.
+CNB: `h1s97x/plugins/contrib-arcade-tetris`. GitHub mirror: `h1s97x/contrib-arcade-tetris`.
+`action.yml` points at the core repository `h1s97x/contrib-core`, which must exist
+before this shell can run. There is no scheduled workflow in this repository:
+previews are refreshed only when core publishes a new release, so CNB and
+GitHub stay on the same commit.
 
 This repository is a **thin shell**. It contains no game code: it fixes
 `renderer: tetris` and forwards every other input to the shared
@@ -40,7 +42,8 @@ grid, palettes, all renderers, the CLI, the GitHub Action and the CNB plugin.
 ```
 
 Everything else from the core Action works here too: `platform`, `user_name`,
-`github_token` and the per-output query options (`palette`, `color_dots`,
+`github_token`, `cnb_token`, `gitlab_token`, `metric`, `days`, `base_url`,
+`svg_out_path` and the per-output query options (`palette`, `color_dots`,
 `color_snake`, `renderer`). See the [core README](https://github.com/h1s97x/contrib-core#readme).
 
 ## Why a separate channel
