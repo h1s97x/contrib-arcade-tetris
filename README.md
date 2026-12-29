@@ -21,7 +21,9 @@ them. Regenerate with `bun run demo:shells` in the core repo.
 
 CNB: `h1s97x/plugins/contrib-arcade-tetris`. GitHub mirror: `h1s97x/contrib-arcade-tetris`.
 `action.yml` points at the core repository `h1s97x/contrib-core`, which must exist
-before this shell can run. There is no scheduled workflow in this repository:
+before this shell can run. This repository has a generated CNB check pipeline
+(`.cnb.yml`) that only validates the shell files; it never regenerates, commits
+or publishes anything. There is no scheduled workflow in this repository:
 previews are refreshed only when core publishes a new release, so CNB and
 GitHub stay on the same commit.
 
