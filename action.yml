@@ -51,7 +51,7 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: h1s97x/contrib-core@v3.6.0
+    - uses: h1s97x/contrib-core@72aa2ae764472e19038853a1effe74b30b43374f
       with:
         platform: ${{ inputs.platform }}
         user_name: ${{ inputs.user_name }}

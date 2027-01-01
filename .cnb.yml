@@ -13,7 +13,7 @@
         for f in action.yml README.md CONTRIBUTING.md LICENSE; do
           test -s "$f"
         done
-        grep -Eq 'uses: h1s97x/contrib-core@v[0-9]+\.[0-9]+\.[0-9]+' action.yml
+        grep -Eq 'uses: h1s97x/contrib-core@(v[0-9]+\.[0-9]+\.[0-9]+|[0-9a-f]{40})' action.yml
         grep -q 'renderer: tetris' action.yml
         if [ -d .github/workflows ] && [ -n "$(ls -A .github/workflows)" ]; then
           echo "unexpected GitHub workflow in generated shell" >&2

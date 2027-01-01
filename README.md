@@ -60,7 +60,7 @@ channel by `publish-shells.sh`.
 
 Fork this repo to change branding, default outputs, issue templates or
 maintainers without touching game logic. To use your own core, edit the `uses:`
-line in `action.yml` from `h1s97x/contrib-core@v3.6.0` to your fork and ref.
+line in `action.yml` from `h1s97x/contrib-core@72aa2ae764472e19038853a1effe74b30b43374f` to your fork and ref.
 
 To change how the game actually plays, open a PR against the core renderer in
 [h1s97x/contrib-core](https://github.com/h1s97x/contrib-core) instead — every shell picks up the change
